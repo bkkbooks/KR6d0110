@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0110/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說菩薩行方便境界神通變化經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T09/T09n0271.xml
+    old_id: T09n0271
+hash: sha256:9bc9f5a51f94feac7d3d32c3071fbc15977a238a59c9881b10247a7b18423fd8

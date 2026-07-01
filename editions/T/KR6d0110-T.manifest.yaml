@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR6d0110/T/v1
+canonical_location: https://kanripo.org/bkk/KR6d0110/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說菩薩行方便境界神通變化經
+  identifiers:
+    krp: KR6d0110
+    cbeta: T09n0271
+    cbeta_old_id: T09n0271
+    authorityid: CA0002462
+    json_key: T0271
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T09/T09n0271.xml
+    old_id: T09n0271
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0110_000-T.yaml, hash: 'sha256:9bc9f5a51f94feac7d3d32c3071fbc15977a238a59c9881b10247a7b18423fd8'}
+  - {seq: 1, filename: KR6d0110_001-T.yaml, hash: 'sha256:85ac83381a982f737df792d132a4a27f6b35568026c6a81aebfee36d1edf9e11'}
+  - {seq: 2, filename: KR6d0110_002-T.yaml, hash: 'sha256:b17d704dc7a07bb04e430a996dcfafc33d875b8603bce3ae7c172b6e3f4d95c9'}
+  - {seq: 3, filename: KR6d0110_003-T.yaml, hash: 'sha256:b0cc2a26f54269ccafc112fae13941c664975ec1c0c5f84211bc9c577b13495e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0110_000-T.markers.yaml, hash: 'sha256:bdc269ac4880db2823d7869214e7a6fe4a15b6f99dabf6ee0f93339a0b0b6d30'}
+  - {seq: 1, role: markers, filename: assets/KR6d0110_001-T.markers.yaml, hash: 'sha256:90beb99e357653f7a7f48937efe67c08d102a98deb994a6427be2ca921970a6c'}
+  - {seq: 2, role: markers, filename: assets/KR6d0110_002-T.markers.yaml, hash: 'sha256:efc0e6eb27613af2da5fbaad8d9e826d31130e60bafaa1b9203feadef4cef3a5'}
+  - {seq: 3, role: markers, filename: assets/KR6d0110_003-T.markers.yaml, hash: 'sha256:81a4144f891c31ffc15df5cde218458babb776694fd7a50c5fca4882a718bade'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0110_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6668
+  label: '佛說菩薩行方便境界神通變化
+
+    經卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0110_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 7453
+  label: '佛說菩薩行方便境界神通變
+
+    化經卷中'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0110_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6710
+  label: '佛說菩薩行方便境界神通變
+
+    化經卷下'
+  type: juan
+  level: 1
+hash: sha256:ff00d1f6b27170b3d8c4acd5b728c5bea2754d8bdeaca0baf1fb4e95b30ea923
